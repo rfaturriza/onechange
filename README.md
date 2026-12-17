@@ -4,6 +4,10 @@ OneChange compares a before and an after screenshot of the same screen and shows
 which pixels changed **outside** the area you meant to change. The whole thing
 runs in your browser tab. Screenshots are never uploaded.
 
+**[Try the sample diff](https://onechange-ecru.vercel.app)** · [Contribute](CONTRIBUTING.md)
+
+[![Orange highlights show navigation changes outside the green selection around Explore trips.](docs/preview.png)](https://onechange-ecru.vercel.app)
+
 Use it to check an edit, by a person or a coding assistant, that should have
 touched one button and nothing else. Mark the intended area. Everything that
 changed outside it is counted, grouped and painted orange. Then export an
