@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+.env*
+!.env.example
+scripts/ralph/logs/
+scripts/ralph/.running/
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel/
+.DS_Store
+test-results/
+.data/
